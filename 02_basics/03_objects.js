@@ -12,4 +12,7 @@ const JsUser = {
     lastLoginDays: ["monday", "thursday"]
               }
  
-console.log();
+console.log(JsUser.lastLoginDays);
+console.log(JsUser["age"]);           //better way to access
+
+
